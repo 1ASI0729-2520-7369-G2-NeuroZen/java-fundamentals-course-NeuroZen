@@ -1,227 +1,79 @@
-# 🎓 Java Fundamentals Course - NeuroZen
+# Fundamentos de Java para Principiantes
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Status](https://img.shields.io/badge/Status-Active-success)
+## Resumen del Curso
+Este curso de 1 hora introduce a estudiantes de secundaria a los fundamentos de la programación con Java, incluyendo programación orientada a objetos. **¡No requiere descargas!** Solo abre tu navegador web.
 
-## 📋 Descripción del Curso
+**Duración total**: ~60 minutos  
+**Público objetivo**: Estudiantes de 12 a 17 años sin experiencia en programación  
+**Prerrequisitos**: Ninguno  
+**Herramientas necesarias**: **¡Solo tu navegador web!** (Chrome, Firefox, Safari, Edge)  
+**📂 Repositorio de código fuente**: [https://github.com/1ASI0729-2520-7369-G2-NeuroZen/java-fundamentals-course-NeuroZen](https://github.com/1ASI0729-2520-7369-G2-NeuroZen/java-fundamentals-course-NeuroZen)
 
-Curso completo de **Programación en Java: Fundamentos y Programación Orientada a Objetos** diseñado por el equipo **NeuroZen**. Este curso proporciona una introducción práctica y profesional a Java, uno de los lenguajes más utilizados en la industria del software.
+## Secuencia de la lección
 
-### 🎯 Características del Curso
-- ✅ **5 Sesiones** estructuradas progresivamente
-- ✅ **Nivel Principiante** - No requiere experiencia previa
-- ✅ **Modalidad Teórico-Práctica** con código ejecutable
-- ✅ **Proyectos Reales** aplicados a la industria
-- ✅ **Mejores Prácticas** profesionales desde el inicio
+### Lección 1: Introducción a la programación y Java (12 minutos)
+- **Descripción**: Descubre qué es Java y por qué es uno de los lenguajes más populares. Aprende sobre variables, tipos de datos y operadores básicos.
+- **Enlace**: [Ver la lección](https://youtu.be/O_yhoYlSceE)
+- **Consejos clave**: Java es multiplataforma, las variables almacenan datos, los operadores realizan cálculos.
+- **Empieza a programar**: [Abrir Replit - Variables y Operadores](https://replit.com/)
 
----
+### Lección 2: Métodos (funciones) y parámetros (10 minutos)
+- **Descripción**: Aprende a crear métodos reutilizables para organizar tu código. Descubre cómo pasar información entre métodos usando parámetros.
+- **Enlace**: [Ver la lección](https://youtu.be/BVSXh4nZI68)
+- **Consejos clave**: Los métodos = bloques de código reutilizable, parámetros = información que reciben.
+- **Práctica**: [Crear tus primeros métodos](https://replit.com/) 👈 **¡No necesitas registrarte!**
 
-## 🗂️ Estructura del Repositorio
+### Lección 3: Principios básicos de POO - Encapsulación (12 minutos)
+- **Descripción**: Aprende los fundamentos de la Programación Orientada a Objetos. Descubre qué son las clases, objetos y cómo proteger tus datos con encapsulación.
+- **Enlace**: [Ver la lección](https://youtu.be/DSt7JxELY-4)
+- **Consejos clave**: Clases = plantillas, Objetos = instancias, Encapsulación = proteger datos con private.
+- **Práctica**: [Crear tu primera clase](https://replit.com/) 👈 **¡Comienza al instante!**
 
-```
-java-fundamentals-course-neurozen/
-├── README.md                          # Este archivo
-├── COURSE-GUIDE.md                    # Guía completa del curso con enlaces
-├── starter-files/                     # Archivos base para las prácticas
-│   ├── sesion01/
-│   ├── sesion02/
-│   ├── sesion03/
-│   ├── sesion04/
-│   └── sesion05/
-├── completed-examples/                # Ejemplos completados de referencia
-│   ├── sesion01/
-│   ├── sesion02/
-│   ├── sesion03/
-│   ├── sesion04/
-│   └── sesion05/
-├── scripts/                          # Scripts útiles para el curso
-│   ├── setup.sh
-│   └── compile-all.sh
-└── resources/                        # Recursos adicionales
-    ├── cheatsheets/
-    └── slides/
-```
+### Lección 4: Desarrollo de un programa básico (15 minutos)
+- **Descripción**: Combina todo lo aprendido para crear una aplicación simple pero completa. Aprende a estructurar un programa real con POO.
+- **Enlace**: [Ver la lección](https://youtu.be/13lOYjBTmFA)
+- **Consejos clave**: Divide tu código en clases, usa métodos, aplica encapsulación desde el inicio.
+- **Práctica**: [Desarrollar un programa POO](https://replit.com/) 👈 **¡No es necesario registrarse!**
 
----
+### Lección 5: Mejores prácticas y errores comunes (11 minutos)
+- **Descripción**: Descubre las mejores prácticas para escribir código profesional y aprende a evitar los errores más comunes que cometen los principiantes.
+- **Enlace**: [Ver la lección](https://youtu.be/3amEJVsmsrU)
+- **Consejos clave**: Usa nombres descriptivos, comenta tu código, evita usar == para comparar Strings.
+- **Práctica**: [Aplicar mejores prácticas](https://replit.com/) 👈 **¡Experimenta sin miedo!**
 
-## 🚀 Configuración Inicial
+## Recursos Adicionales
 
-### Prerrequisitos
+- **Código Fuente Completo**: [Repositorio de GitHub](https://github.com/1ASI0729-2520-7369-G2-NeuroZen/java-fundamentals-course-NeuroZen)
+- **Todas las Actividades Prácticas**:
 
-Antes de comenzar, asegúrate de tener instalado:
+| Lección # | Actividad | Empezar a Programar |
+|-----------|-----------|---------------------|
+| 1 | Variables y Operadores | [Replit](https://replit.com/) |
+| 2 | Crear Métodos | [Replit](https://replit.com/) |
+| 3 | Clases y Objetos | [Replit](https://replit.com/) |
+| 4 | Programa Completo POO | [Replit](https://replit.com/) |
+| 5 | Mejores Prácticas | [Replit](https://replit.com/) |
 
-1. **Java Development Kit (JDK) 17 o superior**
-   ```bash
-   # Verificar instalación
-   java -version
-   javac -version
-   ```
+- **Cheat Sheet de Java**: [Ver Guía Rápida](https://github.com/1ASI0729-2520-7369-G2-NeuroZen/java-fundamentals-course-NeuroZen/blob/main/resources/cheatsheets/java-basics.md)
+- **Cuestionario**: Prueba tus conocimientos (próximamente)
 
-2. **Git** (para clonar el repositorio)
-   ```bash
-   git --version
-   ```
-
-3. **Editor de código recomendado:**
-   - [Visual Studio Code](https://code.visualstudio.com/) con la extensión "Extension Pack for Java"
-   - [IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download/)
-   - [Eclipse IDE](https://www.eclipse.org/downloads/)
-
-### Instalación de Java JDK
-
-#### Windows:
-1. Descarga el JDK desde [Oracle](https://www.oracle.com/java/technologies/downloads/) o [Adoptium](https://adoptium.net/)
-2. Ejecuta el instalador
-3. Configura la variable de entorno `JAVA_HOME`
-
-#### macOS:
-```bash
-brew install openjdk@17
-```
-
-#### Linux (Ubuntu/Debian):
-```bash
-sudo apt update
-sudo apt install openjdk-17-jdk
-```
-
-### Clonar el Repositorio
-
-```bash
-# Clonar el repositorio
-git clone https://github.com/tu-usuario/java-fundamentals-course-neurozen.git
-
-# Navegar al directorio
-cd java-fundamentals-course-neurozen
-
-# Dar permisos de ejecución a los scripts (Linux/macOS)
-chmod +x scripts/*.sh
-```
+**¡Gracias por completar el curso!**
 
 ---
 
-## 📚 Contenido del Curso
+## 👥 Elaboración
+Universidad Peruana de Ciencias Aplicadas  
+Carrera de Ingeniería de Software  
+Período 202520  
+1ASI0729 Desarrollo de Aplicaciones Open Source  
+NRC 7369
 
-### **Sesión 1: Fundamentos de Java y Estructuras de Control**
-- Introducción a Java
-- Variables y tipos de datos
-- Operadores
-- Estructuras condicionales (if-else)
-- Bucles (for, while, do-while)
+**Nombre del equipo**: NeuroZen  
+**Integrantes del equipo**: 
+- Ian Andre Nawrocki Loureiro - U202312135
+- Diego Gabriel Requena Gutiérrez - U202321774
+- Miguel Angel Vila Guillen - U20231G054
+- Alexander Piero Fernandez Garfias - U202019498
+- Henry Jaredt Montes Ramos - U20231D343
 
-### **Sesión 2: Métodos e Introducción a la POO**
-- Creación de métodos
-- Parámetros y valores de retorno
-- Introducción a Clases y Objetos
-- Constructores
-- Palabra clave `this`
-
-### **Sesión 3: Encapsulación y Estructuras de Datos**
-- Modificadores de acceso (private, public)
-- Getters y Setters
-- Validación de datos
-- Encapsulación correcta
-
-### **Sesión 4: Proyecto Integrador - Aplicación POO**
-- ArrayList y colecciones
-- Manipulación avanzada de cadenas
-- Streams y programación funcional
-- Proyecto: Sistema de Playlist Musical
-
-### **Sesión 5: Mejores Prácticas y Errores Comunes**
-- Convenciones de nomenclatura
-- Código limpio
-- Errores comunes y cómo evitarlos
-- Buenas prácticas profesionales
-
----
-
-## 💻 Cómo Usar Este Repositorio
-
-### 1. Para Estudiantes
-
-#### Opción A: Desarrollo Local
-```bash
-# Navegar a la sesión correspondiente
-cd starter-files/sesion01
-
-# Compilar el código
-javac *.java
-
-# Ejecutar el programa
-java NombreDelArchivo
-```
-
-#### Opción B: Editores en Línea
-Para cada sesión, puedes usar editores en línea (ver enlaces en `COURSE-GUIDE.md`):
-- [Replit](https://replit.com/)
-- [OnlineGDB](https://www.onlinegdb.com/online_java_compiler)
-- [JDoodle](https://www.jdoodle.com/online-java-compiler)
-
-### 2. Para Instructores
-
-```bash
-# Compilar todos los ejemplos
-./scripts/compile-all.sh
-
-# Ver ejemplos completados
-cd completed-examples/sesion01
-```
-
----
-
-## 🛠️ Scripts Disponibles
-
-### `setup.sh`
-Configura el entorno de desarrollo automáticamente.
-```bash
-./scripts/setup.sh
-```
-
-### `compile-all.sh`
-Compila todos los archivos Java del repositorio.
-```bash
-./scripts/compile-all.sh
-```
-
----
-
-## 🎥 Enlaces a Videos del Curso
-
-### Videos Disponibles:
-- **Sesión 1**: [Fundamentos de Java y Estructuras de Control](https://youtu.be/agZxyjDHBOk) ✅
-
-Todos los videos están disponibles en YouTube. Consulta la [Guía Completa del Curso](COURSE-GUIDE.md) para acceder a los enlaces directos de cada sesión.
-
----
-
-## 👥 Equipo NeuroZen
-
-Este curso fue desarrollado por el equipo **NeuroZen** como parte del curso de Ingeniería de Software.
-
-### Metodología de Trabajo:
-- Reuniones semanales de planificación
-- Desarrollo colaborativo usando Git/GitHub
-- Revisión de código por pares
-- Documentación continua
-
----
-
-
-## 🤝 Contribuciones
-
-Las contribuciones son bienvenidas. Por favor:
-
-1. Fork el proyecto
-2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-4. Push a la rama (`git push origin feature/AmazingFeature`)
-5. Abre un Pull Request
-
-
-**¡Éxito en tu aprendizaje de Java! 🚀**
-
----
-
-*Última actualización: Noviembre 2025*
+**Fecha de entrega**: 13/11/2025
